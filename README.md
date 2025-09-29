@@ -1,16 +1,23 @@
-## Hi there 👋
+# ¡Hola, soy Aldo 👋
 
-<!--
-**AldoPinoRubilar/AldoPinoRubilar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Apasionado por la seguridad en la nube**  
+🔐 Interesado en **Cloud Security, DevSecOps y Ciberseguridad**  
+📚 Actualmente terminando un **bootcamp de Seguridad Cloud**  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tecnologías e intereses
+- ☁️ AWS | Azure | GCP  
+- 🔒 Seguridad en la nube  
+- ⚡ Automatización y DevSecOps  
+
+---
+
+### 📫 Cómo contactarme
+- [LinkedIn](https://www.linkedin.com/in/aldo-pino-rubilar/)  
+- [Email](mailto:apino01@gmail.com)  
+
+---
+
+✨ ¡Bienvenido/a a mi perfil de GitHub!
+
